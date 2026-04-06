@@ -1,16 +1,26 @@
-## Hi there 👋
+# Marco Ferretti
 
-<!--
-**mferretti/mferretti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer and software developer focused on **data engineering**, **synthetic test data**, and **cloud-native infrastructure**.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌱 Open Source
+
+### [SeedStream](https://github.com/mferretti/SeedStream)
+Seed-based synthetic test data generator for Kafka, PostgreSQL, CSV and JSON.  
+Deterministic, reproducible, pipeline-friendly. Built for integration testing and CI/CD environments.
+
+---
+
+## 🛠 Stack
+
+**Languages** · Java · Python  
+**Infrastructure** · Kubernetes · OpenShift · Helm · ArgoCD · GitOps  
+**Data** · Kafka · PostgreSQL · Redis · External Secrets Operator  
+**Tooling** · Claude Code · GitHub Actions
+
+---
+
+## 📫 Find me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-marcoferretti-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marcoferretti)
